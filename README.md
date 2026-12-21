@@ -6,12 +6,11 @@ An end-to-end Excel analysis of employee attrition: where people leave, why they
 
 ## Dashboard
 
-![Dashboard overview](images/dashboard-1.png)
+![Dashboard overview](dashboard-1.png)
 *Dashboard: KPIs, attrition by job role, tenure, overtime and risk band, with slicers for Department, Job Level and Gender*
 
-![Deep dive](images/dashboard-2.png)
+![Deep dive](dashboard-2.png)
 *Deep Dive: heat map by role and tenure, retention curves, and a what-if cost scenario*
-
 ---
 
 ## Business problem
